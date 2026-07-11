@@ -1946,8 +1946,8 @@ end
 
 -- ====== FIN TP DOWN ======
 
-local modeValLbl = nil
-local function refreshSpeedModeLabel()
+modeValLbl = nil
+function refreshSpeedModeLabel()
     if modeValLbl then
         if laggerToggled then
             modeValLbl.Text = laggerLevel == 1 and "Lagger Mode 1" or "Lagger Mode 2"
